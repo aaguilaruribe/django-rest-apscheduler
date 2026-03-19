@@ -5,3 +5,7 @@ MANIFEST.in
 db.sqlite3
 testing/
 rest_apscheduler.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+spec.md

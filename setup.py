@@ -11,7 +11,9 @@ setup(
   download_url = 'https://github.com/Ronakjain515/django-rest-apscheduler/archive/refs/tags/0.1.5.tar.gz',
   keywords = ['django', 'rest', 'restframework', 'apscheduler', 'scheduler'],
   install_requires=[
-          'apscheduler'
+          'apscheduler>=3.11',
+          'Django>=5.2',
+          'djangorestframework>=3.17',
       ],
   classifiers=[
     'Development Status :: 3 - Alpha',
@@ -23,5 +25,8 @@ setup(
     'Programming Language :: Python :: 3.7',
     'Programming Language :: Python :: 3.8',
     'Programming Language :: Python :: 3.9',
+    'Programming Language :: Python :: 3.10',
+    'Programming Language :: Python :: 3.11',
+    'Programming Language :: Python :: 3.12',
   ],
 )
